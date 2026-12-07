@@ -34,6 +34,21 @@ The evidence documents the virtual lab setup, target identification, network ass
 ### Windows 7 Evidence Captured in Kali Linux
 ![Windows 7 evidence captured in Kali](screenshot%20captured%20and%20saved%20in%20kali%20of%20windows%207.jpg)
 
+
+## 5. Assessment Configuration
+
+### Lab Network Configuration
+![Lab network configuration](set%20Rhost%20and%20Lhost.jpg)
+
+### Assessment Module and Payload Configuration
+![Assessment configuration](use%20exploit%20and%20set%20payload.jpg)
+
+## 6. Post-Assessment Observations
+
+### System Information and Session Observations
+![System information and observations](sys%20info%20and%20help%20command.jpg)
+
+
 ---
 
 **Note:** These screenshots are original evidence from my controlled academic virtual lab.
